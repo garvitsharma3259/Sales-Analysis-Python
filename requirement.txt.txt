@@ -1,0 +1,9 @@
+pandas → data cleaning & analysis
+
+numpy → numerical operations
+
+matplotlib → plots
+
+seaborn → advanced visualizations
+
+jupyter → run the notebook
